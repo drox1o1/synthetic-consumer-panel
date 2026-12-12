@@ -1,0 +1,215 @@
+{
+  "_about": "Reference (anchor) statements for Semantic Similarity Rating (SSR), after Maier et al. 2025 (arXiv:2510.08338). The paper did not publish its anchor text; these sets were written for this skill following the paper's description: short, generic, first-person, domain-independent, one statement per Likert point, several similar-but-not-identical sets whose pmfs are averaged. Point 1 = rejection, 3 = indifference/uncertainty, 5 = clear intent, 2 and 4 sit between their neighbours. Validate custom sets with `ssr.py anchors-check` before use.",
+  "questions": {
+    "purchase_intent": {
+      "question": "How likely are you to purchase the product?",
+      "scale_labels": ["Definitely would not buy", "Probably would not buy", "Might or might not buy", "Probably would buy", "Definitely would buy"],
+      "sets": {
+        "pi_a_plain": [
+          "I definitely would not buy this.",
+          "I probably wouldn't buy it.",
+          "I'm not sure whether I'd buy it or not.",
+          "I would probably buy it.",
+          "I would definitely buy this."
+        ],
+        "pi_b_likelihood": [
+          "It's very unlikely that I'd buy it.",
+          "It's somewhat unlikely that I'd buy it.",
+          "I'm undecided about buying it.",
+          "It's somewhat likely that I'd buy it.",
+          "It's very likely that I'd buy it."
+        ],
+        "pi_c_casual": [
+          "No way, this isn't for me.",
+          "Not really interested, I doubt I'd get it.",
+          "Maybe. I could go either way on it.",
+          "I'd likely pick this up.",
+          "I'd buy this as soon as I could."
+        ],
+        "pi_d_interest": [
+          "I have no interest in purchasing this product.",
+          "I have little interest in purchasing this product.",
+          "I might or might not purchase this product.",
+          "I'm interested and would probably purchase this product.",
+          "I'm very interested and would certainly purchase this product."
+        ],
+        "pi_e_conditional": [
+          "Even at a lower price I wouldn't buy it.",
+          "I'd only consider it if a lot changed.",
+          "I'd need to know more before deciding.",
+          "If the price is right, I'd buy it.",
+          "I'd buy it without hesitation."
+        ],
+        "pi_f_feeling": [
+          "This isn't something I'd ever spend money on.",
+          "I'd probably pass on this one.",
+          "It's okay, but I'm on the fence.",
+          "I like it and would likely give it a try.",
+          "I love it and would definitely buy it."
+        ]
+      }
+    },
+    "relevance": {
+      "question": "How relevant is this product to you?",
+      "scale_labels": ["Not at all relevant", "Slightly relevant", "Moderately relevant", "Very relevant", "Extremely relevant"],
+      "sets": {
+        "rel_a": [
+          "This product has nothing to do with my life.",
+          "This product is only slightly relevant to me.",
+          "This product is somewhat relevant to me.",
+          "This product is quite relevant to my needs.",
+          "This product is exactly what I need."
+        ],
+        "rel_b": [
+          "I would never have a use for this.",
+          "I can't see myself using this much.",
+          "I might use it now and then.",
+          "I can see myself using this regularly.",
+          "I'd use this all the time."
+        ],
+        "rel_c": [
+          "This isn't meant for someone like me.",
+          "It's not really aimed at people like me.",
+          "It could fit me, it could not.",
+          "It feels made for people like me.",
+          "It feels like it was made for me personally."
+        ]
+      }
+    },
+    "appeal": {
+      "question": "Overall, how much do you like this product idea?",
+      "scale_labels": ["Dislike a lot", "Dislike somewhat", "Neither like nor dislike", "Like somewhat", "Like a lot"],
+      "sets": {
+        "app_a": [
+          "I really dislike this idea.",
+          "I don't much like this idea.",
+          "I neither like nor dislike this idea.",
+          "I like this idea.",
+          "I really love this idea."
+        ],
+        "app_b": [
+          "This idea is a turn-off for me.",
+          "This idea doesn't appeal to me much.",
+          "This idea is fine, nothing special.",
+          "This idea is appealing.",
+          "This idea is exciting and very appealing."
+        ],
+        "app_c": [
+          "Honestly, I think this is a bad product.",
+          "It's not a great product in my view.",
+          "It's an average product.",
+          "It's a good product.",
+          "It's a fantastic product."
+        ]
+      }
+    },
+    "uniqueness": {
+      "question": "How new and different is this product compared with what you can buy today?",
+      "scale_labels": ["Not at all different", "Slightly different", "Somewhat different", "Very different", "Extremely different"],
+      "sets": {
+        "uni_a": [
+          "This is the same as products I can already buy.",
+          "This is only slightly different from what's out there.",
+          "This is somewhat different from what's available.",
+          "This is clearly different from what's available.",
+          "I've never seen anything like this before."
+        ],
+        "uni_b": [
+          "Nothing new here at all.",
+          "There's a small new twist, but not much.",
+          "It has a few new things going for it.",
+          "It brings something genuinely new.",
+          "It's completely new and original."
+        ],
+        "uni_c": [
+          "It's just a copy of existing brands.",
+          "It mostly feels like existing brands.",
+          "It's partly familiar and partly new.",
+          "It stands out from existing brands.",
+          "It's unlike any brand I know."
+        ]
+      }
+    },
+    "believability": {
+      "question": "How believable are the claims made about this product?",
+      "scale_labels": ["Not at all believable", "Slightly believable", "Somewhat believable", "Very believable", "Completely believable"],
+      "sets": {
+        "bel_a": [
+          "I don't believe these claims at all.",
+          "I'm quite skeptical of these claims.",
+          "I'm not sure if the claims are true.",
+          "The claims seem believable.",
+          "I completely trust these claims."
+        ],
+        "bel_b": [
+          "This sounds like marketing nonsense.",
+          "Some of this sounds exaggerated.",
+          "It might work as described, it might not.",
+          "It sounds like it would work as described.",
+          "I'm convinced it works exactly as described."
+        ],
+        "bel_c": [
+          "These promises are not credible.",
+          "These promises are hard to take seriously.",
+          "These promises are partly credible.",
+          "These promises are credible.",
+          "These promises are fully credible."
+        ]
+      }
+    },
+    "value_for_money": {
+      "question": "Considering the price, how would you rate the value for money?",
+      "scale_labels": ["Very poor value", "Poor value", "Fair value", "Good value", "Excellent value"],
+      "sets": {
+        "val_a": [
+          "It's a complete rip-off at that price.",
+          "It's overpriced for what you get.",
+          "The price is about fair.",
+          "It's good value for the price.",
+          "It's a real bargain at that price."
+        ],
+        "val_b": [
+          "Not worth the money at all.",
+          "Not really worth the money.",
+          "Worth it, roughly, nothing more.",
+          "Well worth the money.",
+          "Absolutely worth every penny."
+        ],
+        "val_c": [
+          "I'd feel cheated paying that.",
+          "I'd feel I was paying too much.",
+          "I'd feel neutral about paying that.",
+          "I'd feel good about paying that.",
+          "I'd happily pay even more."
+        ]
+      }
+    },
+    "recommend": {
+      "question": "How likely would you be to recommend this product to a friend?",
+      "scale_labels": ["Definitely would not recommend", "Probably would not recommend", "Might or might not recommend", "Probably would recommend", "Definitely would recommend"],
+      "sets": {
+        "rec_a": [
+          "I would never recommend this to anyone.",
+          "I probably wouldn't recommend it.",
+          "I might or might not recommend it.",
+          "I'd probably recommend it to friends.",
+          "I'd definitely tell my friends to get it."
+        ],
+        "rec_b": [
+          "I'd warn friends away from it.",
+          "I wouldn't bring it up with friends.",
+          "I'd mention it only if someone asked.",
+          "I'd suggest it to friends who'd use it.",
+          "I'd rave about it to everyone I know."
+        ],
+        "rec_c": [
+          "It's not worth recommending.",
+          "It's hardly worth recommending.",
+          "It's somewhat worth recommending.",
+          "It's worth recommending.",
+          "It's absolutely worth recommending."
+        ]
+      }
+    }
+  }
+}
